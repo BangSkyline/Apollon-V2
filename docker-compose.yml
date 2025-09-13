@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+   apollon-V2:
+    image: apollon:V2
+    container_name: Apollon-V2
+    restart: unless-stopped
+    networks:
+      cosmos:
+        ipv4_address: 192.168.95.63
+
+networks:
+  cosmos:
+    external: true
+    name: cosmos
