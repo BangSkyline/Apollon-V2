@@ -1,6 +1,9 @@
 # 🌌 Système SOL
 - Dashboard Cosmique
 Un dashboard interactif inspiré du système solaire pour naviguer entre vos services d'infrastructure de manière immersive et intuitive.
+
+![Apollon Banner](preview.png) 
+
 ## 🚀 Concept
 Le Système SOL transforme la navigation entre vos applications en une expérience visuelle unique où chaque service de votre infrastructure est représenté par une planète ou une lune du système solaire. Survolez un service dans les menus latéraux et voyez sa planète correspondante s'afficher au centre avec ses informations détaillées.
 ## ✨ Fonctionnalités
